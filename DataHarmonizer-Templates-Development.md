@@ -1,0 +1,1 @@
+For information on how to build a custom DataHarmonizer template please refer to the application development repository: https://github.com/cidgoh/DataHarmonizer/wiki/DataHarmonizer-Templates
