@@ -1,4 +1,4 @@
-# Template Standard Operating Procedures (SOPs)
+# Standard Operating Procedures (SOPs)
 
 SOPS include instructions for installation, use, and data curation.
 
