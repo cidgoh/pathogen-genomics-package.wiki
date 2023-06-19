@@ -24,7 +24,7 @@
 # GRDI
 
 - [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/grdi/schema.yaml)
-- [schema.json/.yaml/.tsv]()
+- [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/grdi)
   - schema_enums.tsv = Picklists
   - schema_slots.tsv = Fields and Field Categories
 
