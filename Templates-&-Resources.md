@@ -11,6 +11,10 @@ SOP = Standard Operating Procedure
 
 # CanCOGeN (SARS-CoV-2)
 
+Additional Information:
+- [CanCOGeN Contextual Data Specification](https://github.com/cidgoh/pathogen-genomics-package/wiki/CanCOGeN-Contextual-Data-Specification): what is is, why it is importance, and how it works.
+- [CanCOGeN Contextual Data Datasets for Harmonization Training and Quality Control](https://github.com/cidgoh/pathogen-genomics-package/wiki/CanCOGeN-Contextual-Data-Datasets-for-Harmonization-Training-and-Quality-Control)
+
 | Resource | Location | Description |
 | --- | --- | --- |
 | DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
