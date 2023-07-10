@@ -5,12 +5,14 @@ SOP = Standard Operating Procedure
 
 | Resource | Location | Description |
 | --- | --- | --- |
+| DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
 | Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/ambr/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/ambr) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories |
 
 # CanCOGeN (SARS-CoV-2)
 
 | Resource | Location | Description |
 | --- | --- | --- |
+| DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
 | Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/canada_covid19/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/canada_covid19) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories |
 | Reference Guide | _UPLOAD PENDING_ | Reference guides that show field and picklist labels, IDs, descriptions, and specification guidance. |
 | SOP | [SOP.pdf](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/canada_covid19/SOP.pdf) | Contextual data (metadata) curation protocol |
@@ -19,12 +21,16 @@ SOP = Standard Operating Procedure
 
 | Resource | Location | Description |
 | --- | --- | --- |
+| DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
 | Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/gisaid/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/gisaid) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories |
 
 # GRDI
 
 | Resource | Location | Description |
 | --- | --- | --- |
+| GitHub Repository | https://github.com/cidgoh/GRDI_AMR_One_Health | Repository for managing and releasing the GRDI-AMR specification package |
+| Data Collection Template | [XLSX](https://github.com/cidgoh/GRDI_AMR_One_Health/tree/main/Template) | Data collection template that performs data validation and consolidation. |
+| DataHarmonizer Data Collection Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation; encompasses the "merged sheet" tab from the XLSX data collection template |
 | Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/grdi/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/grdi) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories |
 | Reference Guide | [XLSX (Field & Term)](https://github.com/cidgoh/GRDI_AMR_One_Health/tree/main/Reference%20Guide/GRDI_Master-Reference-Guide_v7.6.4.xlsx), [PDF (Field)](https://github.com/cidgoh/GRDI_AMR_One_Health/blob/main/Reference%20Guide/GRDI_Master-Reference-Guide%20-%20Field%20Reference%20Guide%207.6.4.pdf), [PDF (Term)](https://github.com/cidgoh/GRDI_AMR_One_Health/blob/main/Reference%20Guide/GRDI_Master-Reference-Guide%20-%20Term%20Reference%20Guide%207.6.4.pdf), or [Online (Field and Term)](https://docs.google.com/spreadsheets/d/1crc7yQtd8aj5LJYyeDMrNWqUO-o9ulKRkSqAub-51gg/edit?usp=sharing) | Reference guides that show field and picklist labels, IDs, descriptions, and specification guidance. |
 | SOP | [PDF](https://github.com/cidgoh/GRDI_AMR_One_Health/tree/main/SOPs/GRDI_Metadata-Curation-SOP-7.6.pdf) or [Online](https://docs.google.com/document/d/e/2PACX-1vTFrkZ5CaZTgoQLnAnIYPVOrDhl1xkYvCaMIcQ4BfcvH77N9vcy5zRnjyM6dvl4ZwYK2EwhDTc1Rvl1/pub) | Contextual data (metadata) curation protocol |
