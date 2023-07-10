@@ -1,3 +1,4 @@
+**Abbreviations**
 
 SOP = Standard Operating Procedure 
 
@@ -38,30 +39,34 @@ SOP = Standard Operating Procedure
 
 # Monkeypox / Monkeypox International
 
-The Canadian and international Monkeypox specifications were built in concert and share a schema file to facilitate interoperability and data structure comparisons. Canadian Monkeypox elements are designated with "Monkeypox" while the international version is designated by "Monkeypox_international".
-
-- [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/monkeypox/schema.yaml)
-- [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/monkeypox)
-  - schema_enums.tsv = Picklists
-  - schema_slots.tsv = Fields and Field Categories
+| Resource | Location | Description |
+| --- | --- | --- |
+| DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
+| Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/monkeypox/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/monkeypox) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories. The Canadian and international Monkeypox specifications were built in concert and share a schema file to facilitate interoperability and data structure comparisons. Canadian Monkeypox elements are designated with "Monkeypox" while the international version is designated by "Monkeypox_international". |
+| SOP | [SOP_Monkeypox.pdf](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/monkeypox/SOP_Monkeypox.pdf) (Canada), or [SOP_Monkeypox_international.pdf](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/monkeypox/SOP_Monkeypox_international.pdf) | Contextual data (metadata) curation protocols |
 
 # Pathogen Agnostic Package
 
-- [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/pathogen/schema.yaml)
-- [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/pathogen)
-  - schema_enums.tsv = Picklists
-  - schema_slots.tsv = Fields and Field Categories
+| Resource | Location | Description |
+| --- | --- | --- |
+| DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
+| Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/pathogen/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/pathogen) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories |
 
 # PHA4GE (SARS-CoV-2)
 
-- [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/pha4ge/schema.yaml)
-- [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/pha4ge)
-  - schema_enums.tsv = Picklists
-  - schema_slots.tsv = Fields and Field Categories
+| Resource | Location | Description |
+| --- | --- | --- |
+| GitHub Repository | https://github.com/pha4ge/SARS-CoV-2-Contextual-Data-Specification | Repository for managing and releasing the PHA4GE SARS-CoV-2 contextual data specification package |
+| DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
+| Data Collection Template | [XLSX](https://github.com/pha4ge/SARS-CoV-2-Contextual-Data-Specification/blob/master/PHA4GE%20SARS-CoV-2%20Contextual%20Data%20Template.xlsx) or [JSON](https://github.com/pha4ge/SARS-CoV-2-Contextual-Data-Specification/blob/master/PHA4GE_SARS-CoV-2_Contextual_Data_Schema.json) | Data collection template that performs data validation. |
+| Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/pha4ge/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/pha4ge) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories |
+| Reference Guide | [CSV](https://github.com/pha4ge/SARS-CoV-2-Contextual-Data-Specification/blob/master/PHA4GE%20SARS-CoV-2%20Standardised%20Terms.csv) | Reference guide that shows field labels, IDs, descriptions, and specification guidance. |
+| SOP | [Protocols.io](https://dx.doi.org/10.17504/protocols.io.btpznmp6) | Contextual data (metadata) curation protocol |
+| Manuscript | https://doi.org/10.1093/gigascience/giac003 | "Future-proofing and maximizing the utility of metadata: The PHA4GE SARS-CoV-2 contextual data specification package" Griffiths _et al._ |
 
 # PHAC DEXA
 
-- [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/phac_dexa/schema.yaml)
-- [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/phac_dexa)
-  - schema_enums.tsv = Picklists
-  - schema_slots.tsv = Fields and Field Categories
+| Resource | Location | Description |
+| --- | --- | --- |
+| DataHarmonizer Template | https://github.com/cidgoh/pathogen-genomics-package/releases | Web application template for data entry and validation |
+| Schema | [schema.yaml](https://github.com/cidgoh/pathogen-genomics-package/blob/main/templates/phac_dexa/schema.yaml) or [schema.json/.yaml/.tsv](https://github.com/cidgoh/DataHarmonizer/tree/master/web/templates/phac_dexa) | A file that describe the data structure of the specification. Note: schema_enums.tsv = Picklists, schema_slots.tsv = Fields and Field Categories |
