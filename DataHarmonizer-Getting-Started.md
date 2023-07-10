@@ -13,6 +13,7 @@
 - [Exporting](#exporting)
 - [Provenance](#provenance)
 - [More information](#more-information)
+- [Make custom templates](#make-custom-templates)
 - [Version info & updates](#version-info---updates)
 
 ## Basic operations
@@ -159,6 +160,10 @@ For a reference guide that includes picklist
  values, please contact us.
 
 ![more info](https://github.com/cidgoh/DataHarmonizer/blob/master/images/moreInfo.gif)
+
+## Make custom templates
+
+For information on how to build a custom DataHarmonizer template please refer to the application development repository: https://github.com/cidgoh/DataHarmonizer/wiki/DataHarmonizer-Templates
 
 ## Version info & updates
 
