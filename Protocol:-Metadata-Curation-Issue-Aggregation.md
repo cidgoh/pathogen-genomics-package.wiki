@@ -1,0 +1,1 @@
+Pull and triage metadata‑related issues from multiple CIDGOH GitHub repositories and prioritize term‑request items for review.
