@@ -1,22 +1,36 @@
-A protocol for aggregating metadata‑related issues from across CIDGOH GitHub repositories in advance of weekly metadata curation meetings, during which term‑request items will be evaluated and assigned a priority level, curation status, and designated assignee. Issues are consolidated and monitored in the CIDGOH [Metadata Curation GitHub Project](https://github.com/orgs/cidgoh/projects/4/views/3).
+A protocol for aggregating metadata‑related issues from across CIDGOH GitHub repositories (repos) in advance of weekly metadata curation meetings, during which term‑request items will be evaluated and assigned a priority level, curation status, and designated assignee. Issues are consolidated and monitored in the CIDGOH [Metadata Curation GitHub Project](https://github.com/orgs/cidgoh/projects/4/views/3).
 
 ## Repository Types
 
 ### Weekly-Pull
 
-Repositories that require a weekly pull prior to review during the CIDGOH metadata curation meeting. Unfortunately, repos that do not have any pulled issues will not remain within the GitHub project view.
+Repositories that require a weekly pull prior to review during the CIDGOH metadata curation meeting. Unfortunately, repos that do not have any pulled issues will not remain within the GitHub project view. _**Tip:** it is usually easier to just check the issue link below for new issues before trying to pull them into the GitHub project, especially if it's an unlisted repo._
 
-* 
+- GENEPIO Ontology: https://github.com/GenEpiO/genepio/issues
+- AMBR Package: https://github.com/cidgoh/AMBR_Contextual_data_Specification/issues
+- B2B2B2 Package: https://github.com/cidgoh/B2B2B2_Contextual_Data_Specification/issues
+- CanCOGeN SARS-CoV-2 Package: https://github.com/cidgoh/CanCOGeN_Contextual_Data_Specification/issues
+- GRDI-AMR Package: https://github.com/cidgoh/GRDI_AMR_One_Health/issues
+- HPAI Package: https://github.com/cidgoh/HPAI_Contextual_Data_Specification/issues
+- MPox Package: https://github.com/cidgoh/MPox_Contextual_Data_Specification/issues
+- PHA4GE Minimal Pathogen Agnostic Package: https://github.com/pha4ge/minimal-pathogen-agnostic-contextual-data-specification/issues
+- PHA4GE SARS-CoV-2 Package: https://github.com/pha4ge/SARS-CoV-2-Contextual-Data-Specification/issues
+- PHA4GE Wastewater Package: https://github.com/pha4ge/Wastewater_Contextual_Data_Specification/issues
 
 ### Case-by-Case Pull
 
 Repositories where issue creators must manually pull their items into the Metadata Curation GitHub project. These are typically external or one‑off repositories from which we do not want to collect all issues (e.g., we only track the specific ENVO new‑term or change‑term requests we submit).
 
-* 
+- External Ontologies; examples: 
+  - ENVO Ontology: https://github.com/EnvironmentOntology/envo/issues
+  - OBI Ontology: https://github.com/obi-ontology/obi/issues
+  - ECTO Ontology: https://github.com/EnvironmentOntology/environmental-exposure-ontology/issues
 
-## Pull into Listed Repo
+## Protocol: Pull into Listed Repo
 
-### Quick Reference
+A **listed repo** is one that currently appears in the Metadata Curation GitHub project. A repo becomes listed only when it has at least one active issue pulled into the project.
+
+## Quick Reference
 
 1. Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.
 2. Navigate to group for the repository from you wish to pull.
@@ -24,7 +38,7 @@ Repositories where issue creators must manually pull their items into the Metada
 4. Select an issue from the recent items or manually type in the issue label.
 5. Change the `Status` of any new-term or term-change requests to `Under Discussion`.
 
-### Long-Form
+## Long-Form
 
 1. **Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.**
 > <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/7d5654b6-3855-4261-b6cc-5b798c035fc6" />
@@ -40,7 +54,9 @@ Repositories where issue creators must manually pull their items into the Metada
 > <img width="600" height="172" alt="image" src="https://github.com/user-attachments/assets/ca1c2636-04c2-4313-b49f-daafa929efec" />
 
 
-## Pull into Unlisted Repo
+## Protocol: Pull into Unlisted Repo
+
+An **unlisted repository** is one that does not currently appear in the Metadata Curation GitHub project because it has no active issues pulled into the project. It remains unlisted until an issue from that repository is added.
 
 ### Quick Reference
 
