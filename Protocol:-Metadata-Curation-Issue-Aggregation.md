@@ -1,4 +1,4 @@
-Pull and triage metadata‑related issues from multiple CIDGOH GitHub repositories and prioritize term‑request items for review in the [Metadata Curation Project](https://github.com/orgs/cidgoh/projects/4/views/3).
+A protocol for aggregating metadata‑related issues from across CIDGOH GitHub repositories in advance of weekly metadata curation meetings, during which term‑request items will be evaluated and assigned a priority level, curation status, and designated assignee. Issues are consolidated and monitored in the CIDGOH [Metadata Curation GitHub Project](https://github.com/orgs/cidgoh/projects/4/views/3).
 
 ## Weekly-Pull
 
