@@ -1,15 +1,30 @@
 A protocol for aggregating metadata‑related issues from across CIDGOH GitHub repositories in advance of weekly metadata curation meetings, during which term‑request items will be evaluated and assigned a priority level, curation status, and designated assignee. Issues are consolidated and monitored in the CIDGOH [Metadata Curation GitHub Project](https://github.com/orgs/cidgoh/projects/4/views/3).
 
-## Weekly-Pull
+## Repository Types
 
-**Repositories:**
+### Weekly-Pull
 
-Repositories that require a weekly pull prior to review during the CIDGOH metadata curation meeting. Unfortunately, repos that do not have any pulled issues will not remain within the GitHub project view - in which case it is better to just check the repo directly for issues before pulling.
+Repositories that require a weekly pull prior to review during the CIDGOH metadata curation meeting. Unfortunately, repos that do not have any pulled issues will not remain within the GitHub project view.
+
 * 
 
-## Case-by-Case Pull
+### Case-by-Case Pull
+
+Repositories where issue creators must manually pull their items into the Metadata Curation GitHub project. These are typically external or one‑off repositories from which we do not want to collect all issues (e.g., we only track the specific ENVO new‑term or change‑term requests we submit).
+
+* 
 
 ## Pull into Listed Repo
+
+### Quick Reference
+
+1. Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.
+2. Navigate to group for the repository from you wish to pull.
+3. Go to and select the search bar a the bottom of the group.
+4. Select an issue from the recent items or manually type in the issue label.
+5. Change the `Status` of any new-term or term-change requests to `Under Discussion`.
+
+### Long-Form
 
 1. **Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.**
 > <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/7d5654b6-3855-4261-b6cc-5b798c035fc6" />
@@ -21,7 +36,22 @@ Repositories that require a weekly pull prior to review during the CIDGOH metada
 4. **Select an issue from the recent items or manually type in the issue label.** We normally only pull in open issues, not closed issues or PRs.
 > <img width="600" height="268" alt="image" src="https://github.com/user-attachments/assets/8fc45a7d-6c2f-4a38-9305-3195aef83918" />
 
+5. **Change the `Status` of any new-term or term-change requests to `Under Discussion`.** This will move the issue to the Discussion tab, reading it for the metadata curation meeting. 
+> <img width="600" height="172" alt="image" src="https://github.com/user-attachments/assets/ca1c2636-04c2-4313-b49f-daafa929efec" />
+
+
 ## Pull into Unlisted Repo
+
+### Quick Reference
+
+1. Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.
+2. Change the view to no longer group by repositories (or any other grouping). Note: Do not save this view.
+3. Go to the search bar at the bottom of the view.
+4. Type `#repo-name` and select the desired repository.
+5. Select an issue from the recent items or manually type in the issue label.
+6. Change the `Status` of any new-term or term-change requests to `Under Discussion`.
+
+### Long-Form
 
 1. **Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.**
 > <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/7d5654b6-3855-4261-b6cc-5b798c035fc6" />
@@ -38,6 +68,7 @@ Repositories that require a weekly pull prior to review during the CIDGOH metada
 5. **Select an issue from the recent items or manually type in the issue label.** We normally only pull in open issues, not closed issues or PRs.
 > <img width="500" height="332" alt="image" src="https://github.com/user-attachments/assets/cd2cab34-94af-4278-b743-00223dd89a18" />
 
-
+6. **Change the `Status` of any new-term or term-change requests to `Under Discussion`.** This will move the issue to the Discussion tab, reading it for the metadata curation meeting. 
+> <img width="600" height="172" alt="image" src="https://github.com/user-attachments/assets/ca1c2636-04c2-4313-b49f-daafa929efec" />
 
 
