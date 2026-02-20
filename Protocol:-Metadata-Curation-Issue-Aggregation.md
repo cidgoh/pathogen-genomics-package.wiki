@@ -30,7 +30,7 @@ Repositories where issue creators must manually pull their items into the Metada
 
 A **listed repo** is one that currently appears in the Metadata Curation GitHub project. A repo becomes listed only when it has at least one active issue pulled into the project.
 
-## Quick Reference
+### Quick Reference
 
 1. Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.
 2. Navigate to group for the repository from you wish to pull.
@@ -38,7 +38,7 @@ A **listed repo** is one that currently appears in the Metadata Curation GitHub 
 4. Select an issue from the recent items or manually type in the issue label.
 5. Change the `Status` of any new-term or term-change requests to `Under Discussion`.
 
-## Long-Form
+### Long-Form
 
 1. **Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.**
 > <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/7d5654b6-3855-4261-b6cc-5b798c035fc6" />
