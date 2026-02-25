@@ -28,7 +28,7 @@ Repositories where issue creators must manually pull their items into the Metada
 
 ## Protocol: Pull into Listed Repo
 
-A **listed repo** is one that currently appears in the Metadata Curation GitHub project. A repo becomes listed only when it has at least one active issue pulled into the project.
+A **listed repo** is one that currently appears in the Metadata Curation GitHub project. A repo becomes listed only when it has at least one active issue pulled into the project. NOTE: You can still pull into a listed repo using the "Pull into Unlisted Repo" protocol.
 
 ### Quick Reference
 
@@ -60,31 +60,27 @@ An **unlisted repository** is one that does not currently appear in the Metadata
 
 ### Quick Reference
 
-1. Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.
-2. Change the view to no longer group by repositories (or any other grouping). Note: Do not save this view.
-3. Go to the search bar at the bottom of the view.
-4. Type `#repo-name` and select the desired repository.
-5. Select an issue from the recent items or manually type in the issue label.
-6. Change the `Status` of any new-term or term-change requests to `Under Discussion`.
+1. Go to the [View All](https://github.com/orgs/cidgoh/projects/4/views/10) tab.
+2. Go to the search bar at the bottom of the view.
+3. Type `#repo-name` and select the desired repository.
+4. Select an issue from the recent items or manually type in the issue label.
+5. Change the `Status` of any new-term or term-change requests to `Under Discussion`.
 
 ### Long-Form
 
-1. **Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/3) tab.**
-> <img width="600" height="75" alt="image" src="https://github.com/user-attachments/assets/7d5654b6-3855-4261-b6cc-5b798c035fc6" />
+1. **Go to the [Backlog](https://github.com/orgs/cidgoh/projects/4/views/10) tab.**
+> <img width="700" height="75" alt="image" src="https://github.com/user-attachments/assets/6c38682d-20e1-43ae-9a52-3480227e5d76" />
 
-2. **Change the view to no longer group by repositories (or any other grouping)**. Note: Do not save this view.
-> <img width="400" height="418" alt="image" src="https://github.com/user-attachments/assets/f246a652-b9eb-4e3a-b065-b5ee1e459eeb" />
-
-3. **Go to the search bar at the bottom of the view.**
+2. **Go to the search bar at the bottom of the view.**
 > <img width="600" height="261" alt="image" src="https://github.com/user-attachments/assets/092fc9a9-2df5-4cd1-8e7c-d3327231618b" />
 
-4. **Type `#repo-name` and select the desired repository.**
+3. **Type `#repo-name` and select the desired repository.**
 > <img width="600" height="138" alt="image" src="https://github.com/user-attachments/assets/5268ab54-01c8-4602-b03c-5a85fa280099" />
 
-5. **Select an issue from the recent items or manually type in the issue label.** We normally only pull in open issues, not closed issues or PRs.
+4. **Select an issue from the recent items or manually type in the issue label.** We normally only pull in open issues, not closed issues or PRs.
 > <img width="500" height="332" alt="image" src="https://github.com/user-attachments/assets/cd2cab34-94af-4278-b743-00223dd89a18" />
 
-6. **Change the `Status` of any new-term or term-change requests to `Under Discussion`.** This will move the issue to the Discussion tab, reading it for the metadata curation meeting. 
+5. **Change the `Status` of any new-term or term-change requests to `Under Discussion`.** This will move the issue to the Discussion tab, reading it for the metadata curation meeting. 
 > <img width="600" height="172" alt="image" src="https://github.com/user-attachments/assets/ca1c2636-04c2-4313-b49f-daafa929efec" />
 
 
