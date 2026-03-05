@@ -1,5 +1,9 @@
 A protocol for aggregating metadata‑related issues from across CIDGOH GitHub repositories (repos) in advance of weekly metadata curation meetings, during which term‑request items will be evaluated and assigned a priority level, curation status, and designated assignee. Issues are consolidated and monitored in the CIDGOH [Metadata Curation GitHub Project](https://github.com/orgs/cidgoh/projects/4/views/3).
 
+**Clarification "Pull":**
+
+Pull in this context is not referring to a GitHub "pull request" (PR), but rather a "data pull" that pulls issues from repositories into the GitHub project.
+
 ## Repository Types
 
 ### Weekly-Pull
