@@ -54,10 +54,9 @@ The associated repository content is distributed under a Creative Commons licens
 
 # Identifier Structure
 PCDS CURIES consist of:
-* One or more **alphanumeric words or acronyms**
-* Separated by **single underscores**
-* Optionally ending with a **wildcard (*)** to represent identifier sets or patterns
-  * The wildcard is replaced with a alphanumeric value when instantiated within a schema
+* One or more **alphanumeric words or acronyms**.
+* Separated by **single underscores**.
+* Optionally ending with a **wildcard (*)** to represent identifier sets or patterns; the wildcard is replaced with a alphanumeric value when instantiated within a schema.
 
 **Regex Pattern:**
 
