@@ -1,3 +1,7 @@
+**Author:** Rhiannon Cameron [[0000-0002-9578-0788](http://orcid.org/0000-0002-9578-0788)]
+
+---
+
 # Overview
 
 **The PCDS prefix represents the Pathogen Contextual Data Specifications (PCDS), a set of interoperable data specifications developed to support FAIR, machine‑readable pathogen and One Health omics data.** A Bioregistry application for the PCDS prefix is currently being prepared, and the namespace should be considered under active development.
