@@ -7,7 +7,7 @@ PCDS is developed by the Ontology team at the Centre for Infectious Disease Geno
 
 **Namespace authority:** Pathogen Contextual Data Specifications
 
-**Homepage:** https://spec.cidgoh.ca/ [under development]
+**Homepage:** https://spec.cidgoh.ca/ _[under development]_
 
 **Source repository:** https://github.com/cidgoh/pathogen-genomics-package
 
