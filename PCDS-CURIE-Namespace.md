@@ -3,7 +3,7 @@
 **The PCDS prefix represents the Pathogen Contextual Data Specifications (PCDS), a set of interoperable data specifications developed to support FAIR, machine‑readable pathogen and One Health omics data.** A Bioregistry application for the PCDS prefix is currently being prepared, and the namespace should be considered under active development.
 PCDS is developed by the Ontology team at the Centre for Infectious Disease Genomics and One Health (CIDGOH) and integrates ontologies with LinkML schemas to enable consistent, harmonized data modeling across pathogen genomics specifications.
 
-**Prefix:** pcds
+**Prefix:** PCDS
 
 **Namespace authority:** Pathogen Contextual Data Specifications
 
