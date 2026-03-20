@@ -38,7 +38,9 @@ The PCDS namespace is intended for:
 # Development Status
 
 ✅ Active development
+
 📝 Bioregistry application in preparation
+
 🔄 Identifiers may evolve as schemas mature, though backward compatibility and stability are guiding principles.
 
 Users should expect incremental refinement as:
@@ -64,10 +66,6 @@ The following is the regex pattern that follows the CURIE (e.g. `PCDS:<regex>`)
 ^[A-Za-z0-9]+(?:_[A-Za-z0-9]+)*\*?$
 ```
 
-No leading or trailing underscores
-No repeated underscores
-Wildcards appear only at the end of the identifier (if present)
-
 * `^[A-Za-z0-9]+` → starts with a word/acronym (letters or digits).
 * `(?:_[A-Za-z0-9]+)*` → zero or more additional segments, each preceded by a single underscore.
 * `\*?$` → optional trailing wildcard `*`; only at the end of the identifier (if present).
@@ -81,6 +79,6 @@ Fully Qualified CURIEs
 * `PCDS:attribute_package`
 
 Corresponding Local Identifiers
-* `diagnostic_measurement_value_*`
+* `diagnostic_measurement_value_1`
 * `data_steward_contact_name`
 * `attribute_package`
